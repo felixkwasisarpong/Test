@@ -1,0 +1,24 @@
+{
+  "pages": [
+    {
+      "path": "/",
+      "title": "Harbourlight Community Church · Faith for the journey",
+      "description": "A welcoming church community in Accra. Join us for Sunday worship, find a ministry, and discover a place to belong."
+    },
+    {
+      "path": "/contact",
+      "title": "Plan a Visit · Harbourlight Community Church",
+      "description": "Have questions or planning your first Sunday? Get in touch with Harbourlight Community Church."
+    },
+    {
+      "path": "/media",
+      "title": "Media · Harbourlight Community Church",
+      "description": "Explore reflections, messages, and Scripture resources from Harbourlight Community Church."
+    },
+    {
+      "path": "/sermons",
+      "title": "Sermons · Harbourlight Community Church",
+      "description": "Browse sermon themes and Scripture reflections for the journey of faith."
+    }
+  ]
+}
